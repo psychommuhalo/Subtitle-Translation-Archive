@@ -1,0 +1,2755 @@
+﻿1
+00:00:11,439 --> 00:00:16,189
+你好啊 旅行者！欢迎回到我们关于《矮人要塞》开发历程的系列节目
+- Hello there, traveller! And welcome back to our series on the development of Dwarf Fortress.
+
+2
+00:00:16,189 --> 00:00:20,113
+如果你错过了第一集 那集是我们第一次见到扎克和塔恩·亚当斯兄弟
+If you missed our first episode, that's where we first met Zach and Tarn Adams, 
+
+3
+00:00:20,113 --> 00:00:23,529
+这对兄弟因共同热爱游戏制作而创作了 
+a pair of brothers whose shared love of game-making had them create 
+
+4
+00:00:23,529 --> 00:00:28,736
+数十款探索系统化设计的实验性作品
+dozens of experimental titles playing with systemic design. 
+
+5
+00:00:28,736 --> 00:00:34,081
+上集结束时 他们正准备发布《矮人要塞》的首个免费版本
+When we left them last they were on the eve of releasing the first free version of Dwarf Fortress, 
+
+6
+00:00:34,081 --> 00:00:43,876
+这款游戏在获得任何形式的商业发行前 他们持续更新了整整5964天
+a game they would go on to spend the next 5,964 days updating before it had any type of broad commercial release. 
+
+7
+00:00:43,876 --> 00:00:47,102
+本集我们将聚焦这十六年的历程：
+In this episode we’re going to explore that 16-year period:
+
+8
+00:00:47,102 --> 00:00:50,375
+见证兄弟俩的的工作、玩家社群的热忱
+The work the brothers did, the community that embraced their game,
+
+9
+00:00:50,375 --> 00:00:54,800
+以及迫使他们将毕生心血商业化的现实困境
+and the real-life drama that pushed them into commercializing their life’s work.
+
+10
+00:00:54,800 --> 00:00:58,042
+本期节目会向你倾泻大量《矮人要塞》的知识
+We're gonna be dumping a lot of Dwarf Fortress knowledge on you, in this episode.
+
+11
+00:00:58,042 --> 00:01:00,258
+我就直说了 不过别担心
+I'm just gonna come out and say it. But don't worry.
+
+12
+00:01:00,258 --> 00:01:05,157
+我的目标是让你看完视频后成为这款游戏的粉丝
+My mission is that, by the end of this video, you will be a fan of Dwarf Fortress. 
+
+13
+00:01:05,157 --> 00:01:07,474
+即便从未玩过 你也会爱上它
+Even if you've never played the game, you'll be a fan.
+
+14
+00:01:07,474 --> 00:01:10,178
+你会开始理解它 至少是朦胧的理解
+You'll kind of understand it. A little bit.
+
+15
+00:01:10,178 --> 00:01:12,829
+所以让我们从...简单的开始
+So let's start with something ... easy. 
+
+16
+00:01:12,829 --> 00:01:14,463
+比如惬意的游船之旅
+A nice boat trip.
+
+17
+00:01:14,463 --> 00:01:18,505
+你懂的 毕竟接下来还有...20分钟的ASCII游戏画面要面对
+Y'know. Before we get to the ... 20 minutes of ASCII gameplay.
+
+18
+00:01:27,579 --> 00:01:30,748
+是啊 看看城市风景总是不错
+- [Tarn] Yeah, always nice to see the city, of course.
+
+19
+00:01:30,748 --> 00:01:34,382
+顺便巡视下我们的领地
+And also just to kind of look around at what we got.
+
+20
+00:01:34,382 --> 00:01:36,101
+太棒了 我超爱这儿
+Yeah, no, it's great. I love it out here.
+
+21
+00:01:36,101 --> 00:01:38,302
+大家都喜欢这样 我是说 没人不爱渡轮
+Everyone loves this. I mean, everyone loves the ferry boat.
+
+22
+00:01:38,302 --> 00:01:41,936
+这是外出的重头戏之一 来到水域中央
+This is one of the highlights of coming out, coming out here, being in the center of the water.
+
+23
+00:01:41,936 --> 00:01:46,196
+被群山环抱...特别是晴天...
+And being surrounded by mountains, erm... Especially on a day...
+
+24
+00:01:46,196 --> 00:01:48,318
+夏天也不错 山上的积雪少了
+Like, it's nice in the summer, too. You get less snow on the mountains.
+
+25
+00:01:48,318 --> 00:01:52,013
+但晴朗时处处碧空如洗
+but when it's not overcast you get blue skies everywhere. - [Danny] Oh, yeah.
+
+26
+00:01:52,013 --> 00:01:54,642
+雷尼尔山清晰可见
+- [Tarn] And you can see Mount Rainier. You can see...
+
+27
+00:01:54,642 --> 00:01:57,270
+能望见...北至加拿大的连绵山脉
+all the mountains all the way up north to Canada.
+
+28
+00:01:57,270 --> 00:02:00,120
+每座山你都能爬上去 知道吗？
+And every single one of these mountains, you can visit, y'know?
+
+29
+00:02:00,120 --> 00:02:02,248
+到处都有徒步路线 太美妙了
+There's hikes everywhere, it's great.
+
+30
+00:02:02,248 --> 00:02:03,662
+你有点像陶德·霍华德：
+- [Danny] You're like Todd Howard:
+
+31
+00:02:03,662 --> 00:02:05,284
+"看见那座山了吗？你可以爬上去"
+"You see that mountain over there? You can climb it." 
+
+32
+00:02:05,284 --> 00:02:06,767
+没错 确实啊
+- [Tarn] Yeah, no, this is...
+
+33
+00:02:06,767 --> 00:02:10,682
+这种环境确实会激发你设计这类系统 对吧？
+This is the kind of place that would inspire you to make those kind of systems, right?
+
+34
+00:02:10,682 --> 00:02:12,240
+这就是...
+And ... and that was one of those things...
+
+35
+00:02:12,240 --> 00:02:14,600
+我们之前聊过的那些实验性小游戏的灵感来源
+When I was talking about, like, weird little games we worked on, and stuff.
+
+36
+00:02:14,600 --> 00:02:17,192
+大家都有的那种创意 比如1994年左右我们做的游戏
+These are the kind of ideas everybody has. We had a game we were making
+
+37
+00:02:17,192 --> 00:02:22,069
+大家都有的那种创意 比如1994年左右我们做的游戏
+in like, erm,  1994, or so...
+
+38
+00:02:22,069 --> 00:02:26,526
+灵感来自——这是第一次在这里见识到这种
+that was kinda based on – and this is the first place we saw this –
+
+39
+00:02:26,526 --> 00:02:28,861
+《中土战争》这款老游戏
+"War in Middle Earth" was this old game
+
+40
+00:02:28,861 --> 00:02:36,300
+既有战略地图 又有个横向卷轴式的奇怪战斗视角
+where you had a strategy map but you also had, like, this weird combat view that was side-scroll-y? 
+
+41
+00:02:36,300 --> 00:02:38,655
+能看到霍比特人和兽人行走
+ Like, you could see little Hobbits and Orcs walking
+
+42
+00:02:38,655 --> 00:02:41,052
+背景会动态变化
+and you could see the background. 
+
+43
+00:02:41,052 --> 00:02:43,796
+比如靠近魔多山时 背景里就会出现魔多山
+So if you were close enough to Mount Doom it'd put, like, a Mount Doom in the background. 
+
+44
+00:02:43,796 --> 00:02:45,480
+我们想程序化生成这种效果
+ So we were gonna proceduralize that,
+
+45
+00:02:45,480 --> 00:02:48,229
+制作程序化地图并检测与地标的距离
+make this procedural map and detect the distance to the landmarks,
+
+46
+00:02:48,229 --> 00:02:51,809
+当角色走过这些区域时在背景显示对应景观
+and then kinda show them behind you when you were walking through these areas, and stuff?
+
+47
+00:02:51,809 --> 00:02:57,898
+对 就是这种人人...都想实现的创意
+[Tarn] And so, yeah, it's like the kinda thing that everybody... Everybody wants to do. Erm... 
+
+48
+00:02:57,898 --> 00:03:02,900
+所有这些不同游戏最终都殊途同归
+All these, all these different games were always kinda headed in the same direction.
+
+49
+00:03:04,700 --> 00:03:08,146
+《矮人要塞》是殖民模拟游戏
+- [Tarn] Dwarf Fortress is a colony management game.
+
+50
+00:03:08,146 --> 00:03:13,019
+你统领一群矮人开山掘矿
+You basically have a group of Dwarves, and they mine in the mountain.
+
+51
+00:03:13,019 --> 00:03:18,979
+不直接操控某个矮人 而是统筹安排
+You don't control any specific Dwarf, but you just kind of order their general activities
+
+52
+00:03:18,979 --> 00:03:22,631
+随机应变处理各类危机
+and just make the best of things as trouble comes your way, on occasion,
+
+53
+00:03:22,631 --> 00:03:24,797
+——矮人们总会遇到各种倒霉事
+as it tends to do with the poor little Dwarves.
+
+54
+00:03:24,797 --> 00:03:27,006
+要确保酒精供应充足
+And make sure that you have enough alcohol to drink
+
+55
+00:03:27,006 --> 00:03:32,112
+还要种植蘑菇、打造金制高脚杯等等
+and, er, make sure that you're farming mushrooms and making little golden goblets, and so forth. 
+
+56
+00:03:32,112 --> 00:03:39,365
+但游戏的独特之处在于它始于一个程序生成的历史悠久的世界
+But when it comes to what makes the game more unique is that it actually takes place in a persistent world 
+
+57
+00:03:39,365 --> 00:03:41,540
+而且每次都会为你生成一个全新的世界
+that the game will cook-up for you each time.
+
+58
+00:03:41,540 --> 00:03:44,062
+你可以运行"世界生成"功能
+So you can run a "world generation",
+
+59
+00:03:44,062 --> 00:03:53,058
+每次"世界生成"都会为你创建一个模拟数百年的文明史的地图
+ which is sorta this historical procedure that runs out some hundreds' of years of history  in a world map that's been cooked-up just for you. 
+
+60
+00:03:53,058 --> 00:03:57,944
+你可以在同一地图反复建立要塞
+And then you can play as many fortresses as you want, in that map
+
+61
+00:03:57,944 --> 00:04:01,801
+新旧要塞会相互影响
+and the old ones will impact the new ones, and so forth.
+
+62
+00:04:01,801 --> 00:04:05,781
+可能有旧要塞的矮人移民到新要塞
+You might have a Dwarf from your old fortress come and migrate to your new fortress
+
+63
+00:04:05,781 --> 00:04:09,463
+你能认出他们——完全相同的个体
+and you'll recognize them. It'll be the same dwarf, with all the same, y'know...
+
+64
+00:04:09,463 --> 00:04:13,427
+他们保留着保留所有个性特征...连残缺的小指都原样保留
+Their personality's intact. Y'know, whether or not they're missing their pinky finger is intact.
+
+65
+00:04:13,427 --> 00:04:16,609
+所有细节都在 就是同一个矮人
+All that stuff is, is there. It's the same Dwarf. And, erm...
+
+66
+00:04:16,609 --> 00:04:19,038
+还能玩单人RPG模式：
+You can also play a single-player RPG.
+
+67
+00:04:19,038 --> 00:04:22,307
+可以探访废弃的要塞 与老部下交谈...
+So you can visit your retired fortresses, talk to your old Dwarves. I mean...
+
+68
+00:04:22,307 --> 00:04:26,004
+虽然体验有限——毕竟我们没有专业编剧为矮人撰写故事
+It's not that great, right? We don't have, like, a scriptwriter
+
+69
+00:04:26,004 --> 00:04:28,452
+虽然体验有限——毕竟我们没有专业编剧为矮人撰写故事
+writing this whole story of your Dwarves, or whatever.
+
+70
+00:04:28,452 --> 00:04:31,094
+但他们会告诉你近况
+But they'll talk to you about, y'know, what they've been doing and so forth.
+
+71
+00:04:31,094 --> 00:04:34,961
+这么多年来这个系统愈发复杂
+And over the years it's become incredibly complicated, and so forth
+
+72
+00:04:34,961 --> 00:04:40,035
+最终形成了游戏的核心概念
+and that, that feeds into this whole, erm, notion that's at the center of the game
+
+73
+00:04:40,035 --> 00:04:42,052
+"涌现式叙事"
+which is "emergent narrative", right?
+
+74
+00:04:42,052 --> 00:04:47,095
+即便游戏没有预设剧情
+It's the idea that you can be playing a game without a story
+
+75
+00:04:47,095 --> 00:04:52,573
+但当你追踪各种线索和信息时
+but a story will still arise as you follow the different threads
+
+76
+00:04:52,573 --> 00:04:56,150
+故事自然会产生
+and pieces of information that are presented to you
+
+77
+00:04:56,150 --> 00:05:04,526
+因为人脑本就是个故事生成器
+'cos your own mind is a story-building engine and we can help that by, in our game-design processes, 
+
+78
+00:05:04,526 --> 00:05:07,428
+我们通过游戏设计来促进这个过程
+to encourage that kind of thing to happen.
+
+79
+00:05:07,428 --> 00:05:11,254
+所以这本质上就是开发者和玩家合作创造故事
+ So it's really, sort of, a collaboration with the player to produce a bunch of stories. 
+
+80
+00:05:11,254 --> 00:05:15,961
+你谷歌搜索"矮人要塞故事"就能明白我的意思
+ And you can just look-up "Dwarf Fortress stories" as a Google search and you'll see what we mean, erm, 
+
+81
+00:05:15,961 --> 00:05:18,745
+玩家们创作了很多惊人篇章
+by that, 'cos people have done really amazing work.
+
+82
+00:05:20,693 --> 00:05:24,079
+正如塔恩所言 每次"要塞模式"都始于世界生成
+- [Danny] Just as Tarn said, every game of Dwarf Fortress’ main mode
+
+83
+00:05:24,079 --> 00:05:26,920
+正如塔恩所言 每次"要塞模式"都始于世界生成
+"Fortress Mode", begins with world generation
+
+84
+00:05:26,920 --> 00:05:29,802
+模拟数千年历史
+where thousands of years of history are simulated,
+
+85
+00:05:29,802 --> 00:05:37,103
+为矮人们采矿畅饮的世界奠定文化、地质和建筑基础
+ laying the cultural, geological and architectural foundation of the world your Dwarves will mine, and drink, in. 
+
+86
+00:05:37,103 --> 00:05:39,362
+之后你接到指令去"挖穿大地"：
+From here you're told to "Strike the Earth":
+
+87
+00:05:39,362 --> 00:05:43,573
+采矿获取资源建设要塞 吸引更多矮人
+To mine and find minerals that can better your fortress and attract more Dwarves.
+
+88
+00:05:43,573 --> 00:05:46,910
+但也要确保现有矮人保持快乐
+But you’ll also have to make sure that the Dwarves you have are happy.
+
+89
+00:05:46,910 --> 00:05:51,216
+每个矮人都有需求、技能、欲望和情绪
+You see, each Dwarf has their own needs, skills, desires, and moods.
+
+90
+00:05:51,216 --> 00:05:54,413
+他们会交友、信教、养宠物
+They form friendships, faith groups, and have pets.
+
+91
+00:05:54,413 --> 00:05:59,174
+甚至因生活经历产生恐惧与噩梦
+They even have their own fears and nightmares based on things that happen to them in their lives.
+
+92
+00:05:59,174 --> 00:06:03,715
+游戏精髓在于逐步理解层层嵌套的复杂菜单
+The trick with Dwarf Fortress is slowly understanding the layers of complexity
+
+93
+00:06:03,715 --> 00:06:07,181
+游戏精髓在于逐步理解层层嵌套的复杂菜单
+that exist within its complex network of menu screens
+
+94
+00:06:07,181 --> 00:06:12,123
+关于矮人生活的所有信息都埋藏其中
+as it's in these menus that information about your Dwarves and their lives is buried,
+
+95
+00:06:12,123 --> 00:06:15,348
+这些信息正是构建故事的基石
+and it’s this information that helps build stories.
+
+96
+00:06:15,348 --> 00:06:18,740
+嘿 注意到刚才的游戏画面比早期版本...
+Hey, did you notice how some of the gameplay earlier looked...
+
+97
+00:06:18,740 --> 00:06:22,927
+稍微易懂些了吗？
+slightly easier to understand than some of the earlier-earlier gameplay?
+
+98
+00:06:22,927 --> 00:06:24,145
+我是说稍微
+Like, slightly?
+
+99
+00:06:24,145 --> 00:06:28,043
+这是因为尽管核心版《矮人要塞》使用ASCII图形
+That's because, while the core version of Dwarf Fortress uses ASCII graphics,
+
+100
+00:06:28,043 --> 00:06:30,685
+但某个时间点起 玩家们开始自制图形贴图来降低辨识难度
+at a certain point in time, users of the game decided
+
+101
+00:06:30,685 --> 00:06:35,895
+但某个时间点起 玩家们开始自制图形贴图来降低辨识难度
+to make their own graphical tile-sets to make it slightly easier to parse the noise.
+
+102
+00:06:35,895 --> 00:06:39,548
+事实上 通过"DFHack"等第三方软件修改游戏
+In fact, modding the game through third-party software like "DFHack"
+
+103
+00:06:39,548 --> 00:06:42,597
+已经成为《矮人要塞》玩家的必修课
+has become part and parcel of being a Dwarf Fortress player.
+
+104
+00:06:42,597 --> 00:06:45,936
+这只是《矮人要塞》多年进化的一个缩影
+This is just one of the ways in which Dwarf Fortress has evolved over the years.
+
+105
+00:06:45,936 --> 00:06:50,428
+要真正理解现今的《矮人要塞》 我们需要了解它的发展历程
+And to truly understand the game as it exists today, we need to appreciate how far it’s come.
+
+106
+00:06:50,428 --> 00:06:54,312
+我知道这听起来像家庭作业 但这是必要的背景知识
+I know, this sounds like homework, but it's relevant context that we need.
+
+107
+00:06:54,312 --> 00:06:57,953
+给我三分钟 就三分钟
+So just give me three minutes. Three minutes to compress, like,
+
+108
+00:06:57,953 --> 00:07:00,553
+浓缩16年的发展史
+16 years of Dwarf Fortress history.
+
+109
+00:07:00,553 --> 00:07:02,360
+我保证最后会...
+And I promise, at the end I'll...
+
+110
+00:07:02,360 --> 00:07:04,994
+讲个塔恩的趣闻 行不？
+I'll give you one of Tarn's funny anecdotes. Okay?
+
+111
+00:07:04,994 --> 00:07:07,669
+成交？开始吧！
+Deal? Let's do it!
+
+112
+00:07:07,669 --> 00:07:13,715
+2006年8月8日 《矮人要塞》首个版本（0.21版）发布
+On 8th August 2006 the first version of Dwarf Fortress (version 0.21) was made public.
+
+113
+00:07:13,715 --> 00:07:16,805
+包含要塞模式和冒险模式
+In this you could play Fortress Mode or Adventure Mode.
+
+114
+00:07:16,805 --> 00:07:19,238
+要塞模式是主要玩法
+Fortress Mode is the main mode in Dwarf Fortress,
+
+115
+00:07:19,238 --> 00:07:21,196
+经营矮人要塞
+where you run a fortress of Dwarves.
+
+116
+00:07:21,196 --> 00:07:25,677
+冒险模式则控制单个角色探索世界
+And Adventure Mode is where you control a single character and explore the world.
+
+117
+00:07:25,677 --> 00:07:28,696
+早期冒险模式主要是用来
+In this early era, the main reason for Adventure Mode was, really,
+
+118
+00:07:28,696 --> 00:07:34,990
+探索那些你亲手建立又亲手毁掉的要塞（双关语无意）
+to load up old fortresses you’d built and run into the ground (no pun intended), to explore them one more time. 
+
+119
+00:07:34,990 --> 00:07:39,538
+与现代版最大区别在于没有Z轴
+The big difference between this and modern versions of the game is that there was no Z-axis. 
+
+120
+00:07:39,538 --> 00:07:44,403
+游戏缺乏纵深 不能向下挖掘
+The game had no depth. You couldn't dig down – into the ground underneath you.
+
+121
+00:07:44,403 --> 00:07:47,048
+这对一个采矿游戏可谓是致命缺陷
+Something that seems pretty critical to a game about mining.
+
+122
+00:07:47,048 --> 00:07:52,322
+玩家只能从山体外侧横向挖掘
+No, instead you started outside of a mountain, and dug laterally into that mountainside. 
+
+123
+00:07:52,322 --> 00:07:57,363
+经过约一年以修复bug为主的更新后
+After about a year of updates (mostly concerning bug fixes), the next major update came...
+
+124
+00:07:57,363 --> 00:08:02,709
+0.27版带来了革命性的Z轴 矮人们终于能向下挖了！
+Version 0.27 added the elusive Z-axis, allowing Dwarves to dig down!
+
+125
+00:08:02,709 --> 00:08:05,929
+随之而来的是洞穴系统更新
+And, as such, it also included several updates to caverns.
+
+126
+00:08:05,929 --> 00:08:10,274
+世界生成中的新生物群落、大量新生物和可建造物品
+New biomes in world generation, plenty of new creatures, and objects to create.
+
+127
+00:08:10,274 --> 00:08:14,208
+矮人系统也获升级 包括更细致的技能树
+Dwarves were given updates, too, including more detailed skills.
+
+128
+00:08:14,208 --> 00:08:19,716
+2010年愚人节发布的0.31版是个重大里程碑
+The next major milestone came on April Fools' Day 2010 with version 0.31.
+
+129
+00:08:19,716 --> 00:08:22,776
+这次更新为物品添加了材料和属性
+A massive update, which added materials and attributes to objects,
+
+130
+00:08:22,776 --> 00:08:24,793
+要塞细节更丰富
+more detailed fortresses
+
+131
+00:08:24,793 --> 00:08:27,569
+房间和洞穴类型扩展
+with an expanded suite of rooms and cavern types.
+
+132
+00:08:27,569 --> 00:08:33,485
+军事战斗系统大改——涵盖训练、装备、战术、战斗
+Huge updates to how military combat worked – including training, equipment, tactics, combat, 
+
+133
+00:08:33,485 --> 00:08:35,140
+还有详细身体部位
+and detailed body parts.
+
+134
+00:08:35,140 --> 00:08:37,363
+医院和医疗系统加入
+Hospitals and healthcare were added, too.
+
+135
+00:08:37,363 --> 00:08:39,596
+矮人拥有更多属性包括情绪
+Dwarves had more stats, including emotions.
+
+136
+00:08:39,596 --> 00:08:43,663
+身体细节扩展到器官、皮肤、指甲和骨骼
+They had more detailed body parts with organs, skin, nails and bones.
+
+137
+00:08:43,663 --> 00:08:45,504
+新增外貌属性
+They had more appearance attributes
+
+138
+00:08:45,504 --> 00:08:49,237
+甚至获得存储心理健康属性的灵魂
+and they even got souls, which stored mental-health attributes.
+
+139
+00:08:49,237 --> 00:08:54,327
+2012年情人节发布的0.34版添加城镇、贸易市场
+Two years later on Valentine's day, v0.34 added towns, trading markets,
+
+140
+00:08:54,327 --> 00:08:58,831
+还有放牧、食物、吸血鬼、狼人、亡灵生物和世界中的"邪恶"区域
+grazing, food, Vampires, Werewolves, undead creatures
+
+141
+00:08:58,831 --> 00:09:00,923
+还有放牧、食物、吸血鬼、狼人、亡灵生物和世界中的"邪恶"区域
+and "evil" parts of the world.
+
+142
+00:09:00,923 --> 00:09:04,258
+包含历史人物 矮人需要饮食
+It had historical figures, Dwarves needed to eat and drink
+
+143
+00:09:04,258 --> 00:09:06,208
+法律与司法系统上线
+and law and justice was added.
+
+144
+00:09:06,208 --> 00:09:13,665
+2014年夏开始的0.4系列更新让游戏复杂度彻底失控
+The v0.4 updates began in the summer of 2014 and this is where Dwarf Fortress’ complexity began to get really out of control. 
+
+145
+00:09:13,665 --> 00:09:19,397
+代码改动使要塞外部世界不再处于冻结状态
+In these updates, changes were made to the game’s code, allowing the world outside of your fortress to be simulated 
+
+146
+00:09:19,397 --> 00:09:22,739
+而是持续模拟
+instead of it being in a frozen state when you weren’t looking at it.
+
+147
+00:09:22,739 --> 00:09:26,406
+酒馆更新允许访客与要塞贸易
+The tavern update allowed people to visit and trade with your forts,
+
+148
+00:09:26,406 --> 00:09:30,217
+路过的旅人可能成为居民（包括非矮人种族）
+passing visitors could become citizens – even including non-Dwarves –
+
+149
+00:09:30,217 --> 00:09:32,425
+玩家需要满足其需求
+so you had to figure out their needs.
+
+150
+00:09:32,425 --> 00:09:36,506
+酒馆会发生斗殴 还加入了潜行系统
+Bar fights could happen in taverns. Stealth and sneaking were added.
+
+151
+00:09:36,506 --> 00:09:38,672
+新增大量物品和房间类型
+And there were loads more objects and room types.
+
+152
+00:09:38,672 --> 00:09:42,002
+图书馆能吸引学者 图书馆需要书
+Libraries could attract scholars. Those libraries needed books,
+
+153
+00:09:42,002 --> 00:09:44,044
+书籍可被撰写
+but also books could be written.
+
+154
+00:09:44,044 --> 00:09:49,289
+书籍也可被阅读 知识能在矮人间传播
+Books could also be read, providing knowledge to Dwarves which could be spread to other Dwarves. 
+
+155
+00:09:49,289 --> 00:09:51,287
+游戏转为64位架构
+The game was converted to 64-bit
+
+156
+00:09:51,287 --> 00:09:54,112
+冒险模式也同步更新
+and Adventure Mode was updated throughout this process, too.
+
+157
+00:09:54,112 --> 00:09:58,164
+当然 当时这些都在ASCII版本实现
+Of course, back then all of this was done on the old ASCII version.
+
+158
+00:09:58,164 --> 00:10:03,413
+官方贴图要等到0.5版和Steam发行版
+Dwarf Fortress wouldn’t get official tile-art until version 0.5, and the Steam release.
+
+159
+00:10:03,413 --> 00:10:05,221
+这个我们稍后再谈
+But we'll get to that later.
+
+160
+00:10:05,985 --> 00:10:09,659
+问题是 我们曾有个"矮人经济系统"...
+- The thing is, we had what was called "the Dwarf economy"
+
+161
+00:10:09,659 --> 00:10:14,220
+当定居点发展到足够规模
+er, which was a thing that turned on when you got your, your...
+
+162
+00:10:14,220 --> 00:10:19,276
+出现经纪人、镇长或男爵时就会激活
+your settlement large enough to, kind of, have a broker, maybe a mayor or a baron.
+
+163
+00:10:19,276 --> 00:10:21,451
+具体触发条件记不清了
+I don't remember quite what the switch was.
+
+164
+00:10:21,451 --> 00:10:23,593
+这个系统出了名的容易崩溃
+And it was famously broken (chuckles).
+
+165
+00:10:23,593 --> 00:10:27,999
+我们给每个矮人都开了抽象账户
+Like, there was... Like, we immediately gave every Dwarf an account. An abstract account.  
+
+166
+00:10:27,999 --> 00:10:31,784
+他们会试图用铸币匹配账户金额
+They would try to take the minted coins and match their account to their rooms.  
+
+167
+00:10:31,784 --> 00:10:34,711
+在房间里囤积不同数量的硬币
+ So everyone would be, like, hoarding different amounts of coins. 
+
+168
+00:10:34,711 --> 00:10:35,806
+我们为冒险模式也设计了这点
+And we did this for Adventure Mode,
+
+169
+00:10:35,806 --> 00:10:41,335
+这样当你回到衰败的要塞时房间里会散落财宝
+ so that you could go back and there would be treasures everywhere in these rooms, and stuff. And... Like, after your fortress fell apart. 
+
+170
+00:10:41,335 --> 00:10:45,618
+但问题在于...我们只是随意添加概念
+But, the thing was, they... We, we just started throwing in concepts.
+
+171
+00:10:45,618 --> 00:10:50,452
+比如"现在矮人要支付房租"之类的
+And we were like, "Okay. So now the Dwarves have to pay rent on their rooms," and stuff like that. 
+
+172
+00:10:50,452 --> 00:10:57,098
+如果没有配套系统支撑
+ And if you're not doing that with all of the concepts that come into play, 
+
+173
+00:10:57,098 --> 00:10:59,177
+整个架构就会崩塌 事实也确实如此
+ then it's going to fall apart. And it did.
+
+174
+00:10:59,177 --> 00:11:02,144
+房租很快超出支付能力
+Immediately, the rents kinda went higher than they could pay
+
+175
+00:11:02,144 --> 00:11:05,044
+导致遍地无家可归的矮人...
+and you have all these homeless Dwarves everywhere, and...
+
+176
+00:11:05,044 --> 00:11:06,569
+于是我们移除了这个系统
+and so we took it out.
+
+177
+00:11:06,569 --> 00:11:10,149
+后来我们决定"要正儿八经重做"
+ And then we were like, "We're gonna approach this properly." And so, yeah... 
+
+178
+00:11:10,149 --> 00:11:13,217
+我啃了大量经济学著作
+I got tons of economy books. Learned a bunch of stuff.
+
+179
+00:11:13,217 --> 00:11:16,935
+就像是“现在是商队版本了 我们该弄点商品交易循环”
+Said that, "Okay, now the caravan arc, where we do Fair Cycles,"
+
+180
+00:11:16,935 --> 00:11:20,936
+就像是中世纪市集周期那些的
+like medieval fair cycles and markets, and all of this stuff.
+
+181
+00:11:20,936 --> 00:11:26,718
+我还想到了海上冒险贷款之类的 毕竟游戏背景是1400年左右
+Thinking about, like, "sea loans" for adventures and things like that, 'cos our year is 1400
+
+182
+00:11:26,718 --> 00:11:29,710
+那时保险等概念已初步形成
+and stuff like insurance and stuff had been kind of invented at that point, or whatever.
+
+183
+00:11:29,710 --> 00:11:31,445
+这些酷炫元素
+There's all this cool stuff
+
+184
+00:11:31,445 --> 00:11:36,303
+作为"即将更新"的内容已经挂了...你懂的十六年
+and it's all kinda just out there, as an "upcoming" for the last, y'know, 16 years.
+
+185
+00:11:36,303 --> 00:11:40,250
+这就是你能持续投入的原因吗？
+- [Danny] Is that why it's a project that's easy to keep working on?
+
+186
+00:11:40,250 --> 00:11:44,210
+因为总有新玩法可以加入主体游戏？
+Because there's all these new types of game you basically get to add to the main game?
+
+187
+00:11:44,210 --> 00:11:46,742
+是啊 我的意思是你怎么可能对这个感到无聊呢？
+- [Tarn] Yeah. No, I mean, how can you get bored with this, right? I mean, it's...
+
+188
+00:11:46,742 --> 00:11:48,911
+我是说这...这是...
+It's, er...
+
+189
+00:11:48,911 --> 00:11:51,969
+有太多类似的事情了 比如我们讨论法律
+There's so many things that are like that. I mean, when we were talking about laws
+
+190
+00:11:51,969 --> 00:11:56,830
+像我们讨论经济立法时 进行这种改变以便能够立法
+for the, y'know, the economy. Doing this change so there can be, like, law-making.
+
+191
+00:11:56,830 --> 00:12:00,528
+这种变革究竟该怎么呈现？我们要增加小参议院之类的吗？
+Like, what does that actually look like? Do we add, like, little senates and stuff?
+
+192
+00:12:00,528 --> 00:12:02,253
+还有小村议会之类的？
+And little village councils and things?
+
+193
+00:12:02,253 --> 00:12:04,840
+然后他们进行这些审议什么的？
+And then they have these deliberations and stuff?
+
+194
+00:12:04,840 --> 00:12:07,680
+呃这...真是无穷无尽的迷人
+Er, it's... Yeah, endlessly fascinating.
+
+195
+00:12:07,680 --> 00:12:12,516
+所以 是的我们刚收到了艺术家上传的新文件
+So, yeah, we've just got new, er, files uploaded by the artist.
+
+196
+00:12:12,516 --> 00:12:17,578
+这是儿童款矮人头发
+Which is, er, Dwarven hair for children.
+
+197
+00:12:17,578 --> 00:12:19,368
+在这里的某个地方...
+And somewhere in here...
+
+198
+00:12:19,368 --> 00:12:27,472
+我相信这些小东西应该是给孩子们准备的羊排胡和小胡子吧
+I believe these little things here might be the little mutton chops and beards for the youngsters (laughs). 
+
+199
+00:12:27,472 --> 00:12:31,239
+矮人婴儿出生时就有胡须吗？
+- [Danny] Are Dwarven children born with beards? - They're born...
+
+200
+00:12:31,239 --> 00:12:37,256
+他们出生...我想他们是刮干净出生的 但立刻就开始长了
+I think they're born clean-shaven, but it instantly begins to grow in.
+
+201
+00:12:37,256 --> 00:12:43,173
+就像他们的指甲之类的也会自然生长
+Erm, just like, just like, erm... Yeah, their fingernails and everything else will grow.
+
+202
+00:12:43,173 --> 00:12:46,497
+我是说我想孩子出生时显然是有指甲的
+I mean, I guess kids are born with fingernails, obviously. But the, the length of them,
+
+203
+00:12:46,497 --> 00:12:49,160
+但是它们的长度对我来说是个迷人的问题
+they don't... Actually, that's a fascinating question, to me, 
+
+204
+00:12:49,160 --> 00:12:51,020
+现在会让我非常困扰
+that's gonna disturb the heck out of me now,  
+
+205
+00:12:51,020 --> 00:12:54,832
+就像...小婴儿出生时有指甲吗？
+is like... Are little babies born with fingernails?
+
+206
+00:12:54,832 --> 00:12:57,157
+但为什么它们之前不长呢？
+But why weren't they, like, growing before?
+
+207
+00:12:57,157 --> 00:12:59,619
+为什么他们出生时没有大卷的指甲？就像...
+Why aren't they born with big curly nails? Like, when does...
+
+208
+00:12:59,619 --> 00:13:02,693
+它们什么时候开始长的？或者他们出生时没有指甲 是后来才长的？
+When do they start growing? Or are they born without fingernails and they come in?
+
+209
+00:13:02,693 --> 00:13:06,812
+这是我们PAX派对的宣传图
+This is the promotional image for our PAX party. (Chuckles)
+
+210
+00:13:06,812 --> 00:13:13,104
+呃我想那是扎克、我和我们的社区总监亚历山大
+- Er, I think that's Zach, me, and Alexander our Community Director.
+
+211
+00:13:24,683 --> 00:13:26,641
+好
+- All right. - [Fans] Thank you.
+
+212
+00:13:26,801 --> 00:13:28,884
+太棒了 咋了？
+- Excellent. Sup?
+
+213
+00:13:28,884 --> 00:13:31,317
+既然你们站起来了 介意我们也拍张照吗？
+- [Fan 1] While you guys are up, would you mind if we got a picture as well?
+
+214
+00:13:31,317 --> 00:13:33,399
+你们走开了 我们就想 “哦我们应该问问...”
+- [Fan 2] You walked away, and we were like, "Oh, we should ask..." (laughs)
+
+215
+00:13:33,399 --> 00:13:40,233
+是啊 你得问
+- Yeah, no, you gotta ask. Yeah, yeah... - [Fan 2] Thank you so much! (laughs)
+
+216
+00:13:40,233 --> 00:13:46,095
+所以 你们想怎么站都行...
+- So, however you would like to arrange yourselves... (Laughter)
+
+217
+00:13:46,784 --> 00:13:49,509
+《矮人要塞》是个让我觉得自己很笨的游戏
+- [Ryan] Dwarf Fortress is the game that makes me feel stupid (chuckles).
+
+218
+00:13:49,509 --> 00:13:55,049
+说真的 当你尝试游玩时 游戏的深度总会超出预期
+Honestly, you try to play it and there's so much depth to it that you never know what to expect. 
+
+219
+00:13:55,049 --> 00:13:56,959
+起初你只觉得在经营个小要塞
+You start off with just, like, a small little fort. 
+
+220
+00:13:56,959 --> 00:13:59,905
+就像“嘿 我想为我的小人建几个小房间”
+Like, "Hey I wanna build, like a couple little rooms for my people." 
+
+221
+00:13:59,905 --> 00:14:03,151
+但随后你永远无法预料……可能立刻就会遭遇哥布林
+And then you never know... Immediately you're hit with goblins coming in
+
+222
+00:14:03,151 --> 00:14:06,446
+或者是入侵者 又或者任何其他像是冲你来的“圣诞惊喜”
+or an invasion, or any kinda, like, Christmas present coming your way.
+
+223
+00:14:06,446 --> 00:14:09,991
+但我仍然认为 这游戏能一直吸引人的精髓所在 甚至无关游戏本身
+But I still think the best thing that carries forward, like, not even the game,
+
+224
+00:14:09,991 --> 00:14:11,469
+就是它很有趣
+is that it's fun.
+
+225
+00:14:11,469 --> 00:14:13,608
+无论结局是输是赢 你都能乐在其中
+No matter what, if you win or lose, you have fun.
+
+226
+00:14:13,608 --> 00:14:16,316
+你是在创造一个故事 并且享受这个过程
+You're creating a story and having a good time with it.
+
+227
+00:14:16,316 --> 00:14:18,472
+基本上 你就如同身在天堂俯视
+- [Aaron] You're looking up from heaven and looking at all these
+
+228
+00:14:18,472 --> 00:14:20,405
+看着所有这些小家伙跑来跑去
+little guys running around, basically.
+
+229
+00:14:20,405 --> 00:14:24,047
+你吩咐他们做什么 他们有时听话 有时又不听话
+And you tell them what to do, and sometimes they listen and sometimes they don't.
+
+230
+00:14:24,047 --> 00:14:26,338
+有时他们会惹上麻烦
+Sometimes they get into trouble.
+
+231
+00:14:26,338 --> 00:14:30,333
+有时候 某个矮人会敞开大门 放所有哥布林进来把大家屠杀殆尽
+Sometimes one of them will open the gate and all the goblins'll get in and kill everybody,  
+
+232
+00:14:30,333 --> 00:14:33,961
+或者某个矮人会生病 让你在游戏里经历一场小小的瘟疫
+or one of them'll get sick and you'll have your own little pandemic going on. 
+
+233
+00:14:33,961 --> 00:14:36,095
+有时候他们甚至不会互相喂食
+Sometimes they won't feed each other, 
+
+234
+00:14:36,095 --> 00:14:39,293
+或者任由同伴在病床和育儿室里死去 就像…
+or leave people to die in the beds and the nurseries, like... 
+
+235
+00:14:39,293 --> 00:14:41,593
+他们是些非常笨拙的矮人
+They're very clumsy Dwarves.
+
+236
+00:14:41,593 --> 00:14:45,588
+我曾经是一个名叫 Something Awful 的论坛的成员 大概是 2006 或 2007 年吧
+- [Nick] I was a member of a forum called Something Awful. 2006/2007 maybe.
+
+237
+00:14:45,588 --> 00:14:47,774
+也可能是 2008 年 就在那段时间左右
+Like, 2008, somewhere around that timeline.
+
+238
+00:14:47,774 --> 00:14:52,046
+我下载了矮人要塞 它有点让人望而生畏
+And I downloaded it. It was, it was a little daunting because
+
+239
+00:14:52,046 --> 00:14:56,321
+因为 尤其在当时 游戏画面还完全是ASCII 字符图形
+especially back then, it was still all, like, ASCII graphics. So, like, y'know...
+
+240
+00:14:56,321 --> 00:14:59,416
+所以你知道……你看到的不是一个矮人或一头骆驼的图像
+You didn't have, like, a Dwarf or a camel. 
+
+241
+00:14:59,416 --> 00:15:02,432
+你看到的可能是一个 H 字母 或一个分号
+You had like an H or a semi-colon, or a...
+
+242
+00:15:02,432 --> 00:15:05,774
+或者一个…草地就是点和句号 而一个等号也许代表一扇门
+Grass was dots and periods. And an equals sign was a door, maybe,
+
+243
+00:15:05,774 --> 00:15:06,872
+或者别的什么东西 有点想不起来了
+or something. I'm trying to remember.
+
+244
+00:15:06,872 --> 00:15:08,278
+比如 X 代表一个水闸
+ Like, X is a floodgate.
+
+245
+00:15:08,278 --> 00:15:12,128
+而且它是一种与众不同的游戏 因为你不是直接“动手做事”
+And it was a different type of game because you didn't "do things".
+
+246
+00:15:12,128 --> 00:15:15,686
+你是“下达指令” 就像 “嘿 我命令你去建造这个”
+You requested things. Like, "Hey, I want you to build this."
+
+247
+00:15:15,686 --> 00:15:19,067
+如果你指令下得还算正确 也许矮人们会着手去办
+Well, maybe the Dwarves'll get around to that if you've done it kinda right.
+
+248
+00:15:19,067 --> 00:15:23,011
+游戏中会发生一些你不仅没料到 甚至会让你瞠目结舌的事情
+Things happen that you not only don't intend to, but, like, you're surprised by.
+
+249
+00:15:23,011 --> 00:15:26,655
+即使一切都按计划顺利进行 你仍然可能被游戏的发展惊到
+Even if... Everything can be going to plan and you can still be surprised by the game.
+
+250
+00:15:26,655 --> 00:15:28,688
+我记得在官网上还是什么地方 有句话大概是：
+- [Noah] I think, on the website or somewhere, it says like,
+
+251
+00:15:28,688 --> 00:15:31,130
+“你的下一个最爱爱好！”之类的
+"Your new favourite hobby!" or something like that.
+
+252
+00:15:31,130 --> 00:15:33,097
+我对此深以为然
+And I took that very much to heart. Where like,
+
+253
+00:15:33,097 --> 00:15:36,038
+当时的情况是 我会在做作业时就让它在后台运行着
+I'd be doing homework and it would just be on in the background (laughs).
+
+254
+00:15:36,038 --> 00:15:38,734
+然后我总是时不时切回去看看 接着总会发生点什么事
+And then I'd always be checking back in, and then something would happen.
+
+255
+00:15:38,734 --> 00:15:40,918
+我就会想：“哦 开始有意思了” 这太好玩了
+I'd be like, "Oh, great." It's so fun.
+
+256
+00:15:40,918 --> 00:15:43,732
+我们一度进展非常顺利 比如到了秋天
+- [Aaron] We were going great. Like, in the Fall, we'd collect peach pits
+
+257
+00:15:43,732 --> 00:15:47,087
+我们会收集桃核用来酿酒 我的矮人们都乐呵呵的
+and we'd make wine, and my Dwarves would be happy.
+
+258
+00:15:47,087 --> 00:15:50,191
+我们还会稍微搞点农活 我记得种了些蘑菇
+And we'd farm a little bit. I think there were mushrooms.
+
+259
+00:15:50,191 --> 00:15:52,503
+他们超爱蘑菇
+They, they love the mushrooms. Erm...
+
+260
+00:15:52,503 --> 00:15:55,438
+总之一切大体上都顺风顺水 一片祥和
+And everything was generally going great and peaceful.
+
+261
+00:15:55,438 --> 00:15:59,371
+直到一只巨大的七鳃鳗突然出现袭击了我们的要塞
+When a giant lamprey came and descended upon the fort.
+
+262
+00:15:59,371 --> 00:16:04,061
+我记得围攻大概持续了好几年 那只七鳃鳗就在城墙外头转悠
+Erm, I think the siege lasted a couple years. The lamprey hung around the walls.
+
+263
+00:16:04,061 --> 00:16:06,510
+不让任何人进出
+He wouldn't let anyone out or in. 
+
+264
+00:16:06,510 --> 00:16:09,568
+它杀死了前来交易的商人 杀光了周围所有的野生动物
+He killed traders, he killed all the wildlife.
+
+265
+00:16:09,568 --> 00:16:13,818
+最后食物储备真的开始见底了 局面变得极其危急
+Erm, and eventually the food stores really started to dwindle. It got really desperate.
+
+266
+00:16:13,818 --> 00:16:18,519
+于是我派出了我的军队…结果他们被屠杀了 全军覆没
+So I sent the army out ... and they were massacred. They were all gone.
+
+267
+00:16:18,519 --> 00:16:23,957
+那只七鳃鳗一路杀进了要塞内部 到最后只剩下一个小孩子
+Er, the lamprey made his way inside, and by the end of it there was a single child left
+
+268
+00:16:23,957 --> 00:16:26,187
+她躺在医务室的病床上奄奄一息
+er, dying in a hospital bed.
+
+269
+00:16:26,187 --> 00:16:29,596
+没有人能给她喂水
+Erm, no one was there to give her water so, er...
+
+270
+00:16:29,596 --> 00:16:34,154
+所以在她生命的最后几个月里 那只七鳃鳗就在大厅里潜伏着
+She lived out the last couple months of her life with the lamprey lurking the halls.
+
+271
+00:16:34,154 --> 00:16:37,844
+然后一切就都结束了 你知道吧？最终就这么完了
+And that was it, y'know? Eventually it ended. Erm...
+
+272
+00:16:37,844 --> 00:16:42,477
+但这太奇妙了！你在其他任何电子游戏里都体验不到这个
+It was amazing, yeah! You don't get that in any other videogame (laughs).
+
+273
+00:16:43,436 --> 00:16:46,252
+我太爱矮人要塞了哥们
+I love Dwarf Fortress, man.
+
+274
+00:16:51,907 --> 00:16:54,320
+如果说塔恩和扎克是矮人要塞这台机器的引擎
+- [Danny] If Tarn and Zach are Dwarf Fortress’ engine
+
+275
+00:16:54,320 --> 00:16:56,321
+那么玩家社区就是它的燃料
+then the community is its fuel.
+
+276
+00:16:56,321 --> 00:16:58,796
+在矮人要塞中 每个玩家都扮演着上帝的角色
+Each player in Dwarf Fortress is a god,
+
+277
+00:16:58,796 --> 00:17:02,928
+俯身观察 试图解读他们所创造世界中那些渺小生命的悲欢离合
+stretching down to try and decipher the tiny lives of their world’s inhabitants.
+
+278
+00:17:02,928 --> 00:17:07,453
+而这些故事的叙述方式 也伴随着互联网的发展而不断演进
+And the ways in which these stories are told has evolved just as the Internet has.
+
+279
+00:17:07,453 --> 00:17:10,889
+其中最著名的故事恐怕要数“杀舟堡”了
+Arguably the most famous story of them all is "Boatmurdered"
+
+280
+00:17:10,889 --> 00:17:14,350
+它以一种黑色幽默的笔调
+a darkly comedic telling of the fate of a particular Fortress
+
+281
+00:17:14,350 --> 00:17:17,442
+记述了一个特定要塞在长达 14 个游戏年间的兴衰命运
+over the course of 14 in-game years –
+
+282
+00:17:17,442 --> 00:17:21,242
+每一年都由 Something Awful 论坛的一位不同成员接手管理
+each year operated by a different member of the Something Awful forum,
+
+283
+00:17:21,242 --> 00:17:25,357
+每个人续写自己的篇章 然后将游戏存档传给下一位玩家
+each of whom told their story and passed the save-game on to a new player.
+
+284
+00:17:25,357 --> 00:17:28,227
+YouTube 时代则孕育了像 Kruggsmash 这样的创作者
+The YouTube era has given birth to creators like Kruggsmash,
+
+285
+00:17:28,227 --> 00:17:33,967
+他将自己的要塞经营过程与迷人的手绘插画和舒缓的旁白解说相结合
+who combine his fortress gameplay with charming artistic renders and a comforting voiceover. 
+
+286
+00:17:33,967 --> 00:17:36,534
+直播的兴起带来了像 BlindiRL 这样的频道主
+Streaming has led to channels like BlindiRL who,
+
+287
+00:17:36,534 --> 00:17:41,027
+而我们碰巧也雇佣了他来为这部纪录片录制其中用到的大部分游戏画面
+as it happens, we hired to capture much of the gameplay used in this documentary.
+
+288
+00:17:41,027 --> 00:17:44,510
+多年以来 矮人要塞官方论坛一直是这个社区的心脏地带
+The Dwarf Fortress forum has been the heart of this community over the years.
+
+289
+00:17:44,510 --> 00:17:47,267
+Reddit 上有无数分享游戏故事的帖子
+There are countless Reddit threads sharing stories. 
+
+290
+00:17:47,267 --> 00:17:50,509
+像“ A Strange Mood ”和“ Dwarf Fortress Roundtable ”这样的播客节目
+Podcasts like "A Strange Mood" and "Dwarf Fortress Roundtable" 
+
+291
+00:17:50,509 --> 00:17:52,849
+则以奇闻轶事的形式分享主播们在游戏中经历
+ provide whimsical stories from the hosts' games.
+
+292
+00:17:52,849 --> 00:17:55,991
+我会在视频下方的说明中提供所有这些创作者的链接
+I'll leave links to all of these creators in the video's description.
+
+293
+00:17:55,991 --> 00:17:59,909
+为了让游戏故事更加生动 许多玩家自行添加了mod
+To help make their stories more vivid, many fans have added mods of their own
+
+294
+00:17:59,909 --> 00:18:03,666
+包括材质包、界面调整和自定义音效
+including texture packs, interface tweaks, and custom sound effects.
+
+295
+00:18:03,666 --> 00:18:07,394
+但对塔恩和扎克而言 《矮人要塞》设计中最重要的是
+But for Tarn and Zach, the most important part of designing Dwarf Fortress
+
+296
+00:18:07,394 --> 00:18:11,381
+确保能为玩家创造出那些能够激发故事灵感的瞬间
+is ensuring that players are given the moments that inspire stories
+
+297
+00:18:11,381 --> 00:18:14,664
+无论这些瞬间是否在两兄弟的计划之内
+– whether the brothers plan them or not.
+
+298
+00:18:15,562 --> 00:18:19,204
+这么说来 这款游戏叙事体验的核心要素之一
+- [Danny] A core part of the storytelling aspect of it as well,
+
+299
+00:18:19,204 --> 00:18:22,379
+似乎很大程度上也依赖于玩家的想象力？
+seems to be player imagination, to a certain extent? - Yeah
+
+300
+00:18:22,379 --> 00:18:24,943
+是的 就好像 玩家们自己也会添油加醋…有点像共同熬制一锅汤
+- [Danny] Like, they also add... It's like a soup, kind of.
+
+301
+00:18:24,943 --> 00:18:27,016
+对 这是你无法阻止的
+- Yeah, you can't stop that. Like, people...
+
+302
+00:18:27,016 --> 00:18:29,952
+玩家们……他们总是会试图去解释游戏中发生的事情
+People are going to try and explain what happened. And sometimes
+
+303
+00:18:29,952 --> 00:18:31,602
+有时候游戏可能只是随机做出了一个决定
+the game flipped a coin.
+
+304
+00:18:31,602 --> 00:18:33,460
+完全是碰运气
+That's literally what it did.
+
+305
+00:18:33,460 --> 00:18:40,335
+但玩家们会说：不对 这一定是那个复杂的个性系统在起作用
+And they're like, "No. This was the rich personality model, and I looked through
+
+306
+00:18:40,335 --> 00:18:43,140
+我仔细查过了 发现这个矮人性格有点吝啬 所以他才不肯……
+"and I found that this Dwarf was somewhat miserly
+
+307
+00:18:43,140 --> 00:18:46,726
+你知道他们会解释为什么某个矮人没把某个物品送到指定地点
+"and that is why they would not..." Y'know, they didn't bring this item here.
+
+308
+00:18:46,726 --> 00:18:49,908
+而实际上 可能只是因为那个矮人恰好被分配了另一个任务而已对吧
+When literally they just, like, called off on another job or something. Right?
+
+309
+00:18:49,908 --> 00:18:54,071
+这时候 你有时会觉得有点于心不忍
+And, and you, you feel a little guilty about that a bit, sometimes.
+
+310
+00:18:54,071 --> 00:18:57,309
+觉得“不 事实并非如此”或者很想去纠正他们
+That, like, "No, that's not there," or you feel like you want to correct somebody
+
+311
+00:18:57,309 --> 00:19:03,097
+这其实……大家都明白游戏就是这样运作的
+or something like that. But, no, this is just... Everyone knows that this is how it works.
+
+312
+00:19:03,097 --> 00:19:05,155
+至少玩了一段时间之后我想是这样
+I think, at least after a while.
+
+313
+00:19:05,155 --> 00:19:07,976
+当你玩游戏有了一定经验后 你会意识到
+When you've been playing games for a while, you know that you're, kind of...
+
+314
+00:19:07,976 --> 00:19:10,409
+自己某种程度上是在为游戏增添内容 你并不完全清楚游戏内部的机制
+You're adding to it. You don't know quite what's there.
+
+315
+00:19:10,409 --> 00:19:13,125
+这有点像看魔术表演 你不会想走上前去
+It's kind of like a magician. You don't wanna go in and just, like
+
+316
+00:19:13,125 --> 00:19:14,950
+问魔术师他所有戏法的秘密
+ask them all their tricks, or whatever.
+
+317
+00:19:14,950 --> 00:19:18,292
+不过偶尔 玩家们也会低估了游戏实际能做到的程度
+But occasionally they actually underestimated what the game did (laughs).
+
+318
+00:19:18,292 --> 00:19:21,593
+有时我会给他们揭示一个庞大的内在逻辑 告诉他们：“不 这实际上是……”
+I'll spool a giant thing out for them like, "No, this was actually..." y'know?
+
+319
+00:19:21,593 --> 00:19:24,018
+你知道吗？“这其实是一件非常酷的事情”之类的
+"This is a really cool thing that happened," or whatever.
+
+320
+00:19:24,560 --> 00:19:27,185
+比如通过一些 Bug 报告？
+- [Danny] Some bug reports? - [Tarn] Yeah, yeah.
+
+321
+00:19:27,185 --> 00:19:29,946
+对对 我们正在检查所有新提交的 Bug 报告 其中有些相当古怪
+We're looking through all the new bug reports. And there are some weird ones.
+
+322
+00:19:29,946 --> 00:19:34,788
+看起来 狗有可能会搅黄谈判
+It looks like dogs are spoiling parleys, possibly (laughs).
+
+323
+00:19:34,788 --> 00:19:39,174
+比如你正准备和哥布林进行一场高风险的会谈
+So that if you... you're going to have this high-risk meeting with the goblins
+
+324
+00:19:39,174 --> 00:19:41,441
+也许想用一件神器换取他们离开你的要塞
+and maybe exchange an artefact so they'll leave your fort, like,
+
+325
+00:19:41,441 --> 00:19:45,942
+结果你要是带了条狗去 它可能就会直接冲上去攻击对方
+if you bring a dog with you it'll just start attacking, or whatever.
+
+326
+00:19:46,934 --> 00:19:50,935
+好像完全不顾及场合 因为它觉得自己最懂
+It's like, it does not respect what is going on here, 'cos the dog knows best.
+
+327
+00:19:50,935 --> 00:19:55,049
+“弩箭穿透了地板” “他们不储存毛发”
+- [Tarn] "Crossbow bolts falling through the floor." "They don't stockpile hair."
+
+328
+00:19:55,049 --> 00:19:58,679
+“商队装货时卡住了” “出发的货车被‘干掉’了”
+- "Caravan got stuck loading goods." "Departure wagons get killed."
+
+329
+00:19:58,679 --> 00:20:01,463
+“出发的货车被‘干掉’了”
+- Wagons get "killed"? (laughs)
+
+330
+00:20:01,463 --> 00:20:04,554
+这个“干掉”打了引号 看来是发生了什么不好的事
+It says "killed" in quotes, so something bad's happening.
+
+331
+00:20:04,554 --> 00:20:08,294
+"驯养的鹅拒绝下蛋" 呃...
+Er, "tame goose refuses to lay eggs." Well...
+
+332
+00:20:08,294 --> 00:20:12,004
+"狼蜥蜴和狼豺的图形反了？"
+Uh-oh. "Were Iguana and Were Jackal graphics are reversed"?
+
+333
+00:20:12,004 --> 00:20:13,337
+这个我不清楚
+- Oh, yeah, I don't know.
+
+334
+00:20:13,337 --> 00:20:16,649
+很容易修复 只是又一个...
+- Mm. No, it's easy to fix, but just another... 
+
+335
+00:20:16,649 --> 00:20:18,520
+有狼宝宝吗
+- [Danny] Are there Were Babies?
+
+336
+00:20:18,520 --> 00:20:20,361
+没有 不过...
+- No (laughs). No, well... I mean, there...
+
+337
+00:20:20,361 --> 00:20:21,738
+婴儿能变成...？
+- [Zach] Could a baby turn into...?
+
+338
+00:20:21,738 --> 00:20:23,051
+我觉得婴儿可以变成狼人...
+I think a baby could turn into a Were... - A baby... Yeah.
+
+339
+00:20:23,051 --> 00:20:26,868
+婴儿...对 小婴儿可能变成巨型狼人 但会以成年形态活动
+A little baby could turn into a giant Were Creature, but it'll be an adult, but then
+
+340
+00:20:26,868 --> 00:20:28,161
+变回来后...
+when it's done...
+
+341
+00:20:28,161 --> 00:20:33,234
+变身期间会以成人认知理解环境
+And will actually, as it's doing that thing, it will understand its environment as an adult.  
+
+342
+00:20:33,234 --> 00:20:35,721
+但之后又会变回婴儿
+But then it'll turn back into a baby.
+
+343
+00:20:35,721 --> 00:20:38,181
+"怎么处理戈拉克？我笼子里有个戈拉克.."
+- "How do you handle a Gorlak?
+
+344
+00:20:38,181 --> 00:20:40,723
+我打赌狼人也会形成记忆
+Had a Gorlak in a cage.." - [Tarn] I bet the... The Werewolf would form memories, too.
+
+345
+00:20:40,723 --> 00:20:42,616
+天哪这太可怕了 因为...
+Oh god, that's terrible, because the...
+
+346
+00:20:42,616 --> 00:20:49,413
+他们狼人形态时的记忆会存入长期记忆
+When they're in their Werewolf form they would form memories only during that time that would get saved in their long-term memories 
+
+347
+00:20:49,413 --> 00:20:54,330
+但婴儿只能回忆那些狼人时刻
+but then the baby would, like, be able to reflect only on those Werewolf moments.
+
+348
+00:20:54,330 --> 00:20:57,478
+却以成人视角回忆
+But they would reflect on them as if they were an adult.
+
+349
+00:20:57,478 --> 00:21:00,437
+就像被困在奇怪的时间气泡里
+So they'd be trapped in this, like, weird time bubble
+
+350
+00:21:00,437 --> 00:21:03,353
+如同自己的幽灵...
+like they were a ghost of themselves, kind of (chuckles)...
+
+351
+00:21:03,353 --> 00:21:06,828
+经历着这种怪异的月相周期 然后突然 当他们长到两岁
+This weird lunar cycle. And then suddenly, when they're two
+
+352
+00:21:06,828 --> 00:21:11,452
+在游戏中成为一个孩童时 这一切突然就变得合情合理 成为了他们……
+and they're a child in the game, suddenly that's just all contextualized and fine, as their... (Laughter) 
+
+353
+00:21:11,452 --> 00:21:14,137
+成为了他们童年的一部分
+But as their childhood. And they would think of it as
+
+354
+00:21:14,137 --> 00:21:18,200
+他们会把这看作是“在我零岁时发生在我身上的所有这些怪事”
+"All this weird crap that happened to me when I was zero years' old."
+
+355
+00:21:19,069 --> 00:21:21,743
+但这会给我留下伴随一生的心理创伤
+But that traumatizes me for the rest of my life
+
+356
+00:21:21,743 --> 00:21:23,501
+因为那些记忆全都是负面的
+because those memories would all be bad.
+
+357
+00:21:23,501 --> 00:21:27,388
+比如“我杀死我父亲的那次”或者“然后把他吃了”之类的
+It's like, "the time I murdered my father," or whatever, "and ate him," or whatever.
+
+358
+00:21:27,388 --> 00:21:29,869
+然后你就会一遍又一遍地回忆起这些 但是……
+And then you'd just be remembering that over and over, but...
+
+359
+00:21:32,455 --> 00:21:36,488
+嗯 我的问题是 您如何调和内心的两种冲突：
+- [Fan] Erm, my question is: How do you resolve conflicts within yourself
+
+360
+00:21:36,488 --> 00:21:38,690
+一方面想要创造一款极好的游戏 另一方面又想编写能够稳定运行的代码
+between the side of you that wants to make a game that's awesome
+
+361
+00:21:38,690 --> 00:21:41,892
+一方面想要创造一款极好的游戏 另一方面又想编写能够稳定运行的代码
+and the side of you that wants to write code that works?
+
+362
+00:21:45,099 --> 00:21:48,066
+嗯 我的意思是 你看看 Bug 追踪系统里还有多少未解决的问题？
+- [Tarn] Well, I mean, how many open bugs are on the tracker?
+
+363
+00:21:48,066 --> 00:21:50,679
+哦 多着呢
+- [Zach] Oh, there's many. - [Tarn] Yeah.
+
+364
+00:21:50,679 --> 00:21:53,544
+是啊 很显然这个冲突就这样被解决了
+Apparently that conflict is just resolved.
+
+365
+00:21:56,460 --> 00:22:01,092
+ "洞浮怪的皮肤是冷冻的的洞浮怪汁液制成的？"
+- [Tarn] "Cave Floater skin is made from frozen Cave Floater juice"?
+
+366
+00:22:01,092 --> 00:22:03,250
+什么玩意
+- (Chuckles) - What the fuck?
+
+367
+00:22:03,250 --> 00:22:05,488
+是不是像乳胶？
+- [Zach] Latex? - [Tarn] Oh, like latex, yeah.
+
+368
+00:22:05,488 --> 00:22:09,886
+对 能是这种冰冻的...橙色冰块会向你喷射乳胶
+So maybe it's, like, this icy... Yeah, this orange ice-cube that squirts latex at you.
+
+369
+00:22:09,886 --> 00:22:12,156
+就因为数据搞错了
+Just because we screwed up some numbers.
+
+370
+00:22:13,281 --> 00:22:15,304
+你们经常争吵吗？
+- [Danny] Do you guys fight much?
+
+371
+00:22:15,304 --> 00:22:20,115
+现在不了 十几岁的时候吵得厉害
+- Not anymore. We've had our fights, back when we were teenagers about, like...
+
+372
+00:22:20,115 --> 00:22:22,421
+为了……我记得有一次是为了我们当时正在做的那个角斗士游戏
+The one I remember is that gladiator game we were making
+
+373
+00:22:22,421 --> 00:22:26,031
+当时终于有了矢量图形 我们逐个肌肉绘制身体
+where we finally had VG graphics and we were making this body with muscles,
+
+374
+00:22:26,031 --> 00:22:27,364
+就是一块一块画
+one muscle at a time.
+
+375
+00:22:27,364 --> 00:22:30,850
+然后我们就为肌肉群是应该用简单的色块区分……
+And we had a violent disagreement over whether they should be kinda, like,
+
+376
+00:22:30,850 --> 00:22:32,066
+就是单色肌肉块 还是应该在横纹肌上画出肌理纹路等等发生了激烈的争执
+colour-coded...
+
+377
+00:22:32,066 --> 00:22:33,879
+就是单色肌肉块 还是应该在横纹肌上画出肌理纹路等等发生了激烈的争执
+single-colour muscle groups
+
+378
+00:22:33,879 --> 00:22:37,754
+就是单色肌肉块 还是应该在横纹肌上画出肌理纹路等等发生了激烈的争执
+whether they should kind of have striation on the striated muscles, and stuff. Just...
+
+379
+00:22:37,754 --> 00:22:41,093
+现在都记不清当时各自立场了 我想我们只是……
+And we don't even remember who was who, I think, at this point. We were just...
+
+380
+00:22:41,093 --> 00:22:45,010
+我记得我在科学课上解剖过一只猪的胎儿
+I remember, like, I had, er, dissected a foetal pig in science class
+
+381
+00:22:45,010 --> 00:22:48,451
+我对肌肉形态的认知就来源于此
+and that's where my idea of what the muscles should look like was.
+
+382
+00:22:48,451 --> 00:22:51,328
+是 而且我好像还翻过我妈妈的医学书什么的
+Yeah, also I think I was looking at mom's medical books or something.
+
+383
+00:22:51,328 --> 00:22:52,945
+是啊 那次争执 真是…… 
+Yeah, it was just, just not...
+
+384
+00:22:52,945 --> 00:22:55,042
+是一次激烈的争执
+- It was a violent disagreement. - It was a violent disagreement.
+
+385
+00:22:55,042 --> 00:22:58,999
+那么现在 往游戏里添加新的……该怎么称呼它们呢？
+- [Danny] How difficult is it, now, to put new... What would you even call them?
+
+386
+00:22:58,999 --> 00:23:01,474
+《矮人要塞》里的新"要素"难做吗？
+Like, what do you call a "thing" that goes into Dwarf Fortress?
+
+387
+00:23:01,474 --> 00:23:03,385
+我们有个清单
+- [Tarn] Like, we just have a checklist. There's, like,
+
+388
+00:23:03,385 --> 00:23:05,477
+添加要素需要完成50个步骤
+50 things you have to do to add a thing.
+
+389
+00:23:05,477 --> 00:23:09,354
+比如添加音乐形式、诗歌类型
+Like, when we added musical forms or poetry type "things",
+
+390
+00:23:09,354 --> 00:23:13,952
+或是添加被响尾蛇毒害的"症状"机制...
+or when we added, er, the notion of being poisoned by a rattlesnake.
+
+391
+00:23:13,952 --> 00:23:15,699
+我们称之为综合症 比如……
+Like, these "syndromes". We called them syndromes. Like...
+
+392
+00:23:15,699 --> 00:23:22,090
+等等 所以那不是“中毒”本身 而是“中毒”这个概念？
+- [Danny] Wait, so that's not "being poisoned", that's the notion of being poisoned? - Yeah. Like, like, any... 
+
+393
+00:23:22,090 --> 00:23:28,407
+对 这个机制也适用于被木乃伊诅咒后技能检定失败的情况
+'Cos it also works when you're, like, cursed by a Mummy and you fail more of your skill rolls. 
+
+394
+00:23:28,407 --> 00:23:31,766
+这效果类似于被响尾蛇咬伤
+It's like being poisoned by a rattlesnake, but it's kind of a
+
+395
+00:23:31,766 --> 00:23:38,072
+但它更像是一种永久性的状态 一直笼罩着你
+permanent instance of this thing that lives over you. - [Danny] Right. - In a way that can affect you. 
+
+396
+00:23:38,072 --> 00:23:39,655
+但木乃伊诅咒...
+Er, but the Mummy curse...
+
+397
+00:23:39,655 --> 00:23:41,796
+我们在程序生成的生物上……
+We have these on the procedural creatures...
+
+398
+00:23:41,796 --> 00:23:45,313
+或者叫“程序生成的不死生物”上也有类似机制 可以很简单 就像：
+Or "procedural undead". Could just be as easily, like:
+
+399
+00:23:45,313 --> 00:23:48,341
+它们指你一下 然后你身上就开始长出坏死的组织
+They point at you and you have a necrotic thing growing (chuckles)
+
+400
+00:23:48,341 --> 00:23:51,341
+就像描述"如果一条响尾蛇咬了你的手臂" 对吧？
+where it says: "if a rattlesnake bit you on your arm," right?
+
+401
+00:23:51,341 --> 00:23:54,210
+而且人们总是对此津津乐道 我们还有像……
+And, erm, people are always entertained by that. We have, like...
+
+402
+00:23:54,210 --> 00:23:57,474
+那些被遗忘的野兽有时会释放尘埃云
+The Forgotten Beasts have these, like, dust clouds sometimes,
+
+403
+00:23:57,474 --> 00:24:00,024
+或者身上带有粘液会留下一路的痕迹
+or slimes on them that leave a trail.
+
+404
+00:24:00,024 --> 00:24:04,666
+然后如果你放任矮人们的鞋子烂掉而不给他们换新的
+And then if you let your Dwarves' shoes rot away and don't replace them then,
+
+405
+00:24:04,666 --> 00:24:07,044
+那么偶尔你的矮人就会走到某个地方
+occasionally, you'll have your Dwarves pathing through a place
+
+406
+00:24:07,044 --> 00:24:09,495
+那里曾经有这类生物出没过…可能你几年前就已经消灭了那只生物
+where one of those creatures... You vanquished this creature years' ago,
+
+407
+00:24:09,495 --> 00:24:12,736
+但要塞里还留着它造成的污秽
+but there's just a mess in your fortress. And, like, your Dwarves will be
+
+408
+00:24:12,736 --> 00:24:16,619
+然后你的矮人走过去 那些脏东西就会沾到他们脚上
+walking around, and the stuff will transfer to their feet, and then immediately
+
+409
+00:24:16,619 --> 00:24:20,040
+紧接着你就会看到所有这些没穿好鞋的矮人都进了医院
+you'll have all these Dwarves in the hospital – the ones that don't have good shoes –
+
+410
+00:24:20,040 --> 00:24:23,816
+他们的脚就那么开始腐烂
+erm, and their feet are just rotting away. And then the doctor has to come
+
+411
+00:24:23,816 --> 00:24:27,374
+然后医生就得过来做外科手术 把腐烂的组织切除掉
+and do, like, the surgery to, like, excise the rotten tissue.
+
+412
+00:24:27,374 --> 00:24:27,777
+比如...？
+- [Danny] Like...?
+
+413
+00:24:27,777 --> 00:24:29,578
+比如 直接锯掉 而且他们还得进行手术检定
+- Like, just saw it off. And they have to do this surgery roll
+
+414
+00:24:29,578 --> 00:24:32,545
+这个检定和战斗检定、屠宰检定是同一个机制……
+which is the same as a combat roll, which is the same as a butchery...
+
+415
+00:24:32,545 --> 00:24:37,451
+用的都是相同的底层结构 然后 就把那块烂肉切掉
+Erm, it's all the same structures. And, er, yeah, just cut-off that chunk.
+
+416
+00:24:37,451 --> 00:24:39,381
+对于这样一个概念 我们会有一份文档列出：
+A notion like that, we'd have:
+
+417
+00:24:39,381 --> 00:24:44,398
+“在代码的这 50 个地方需要修改以引入这类新概念”
+"Here's the 50 places in the code to add a new concept of that kind."
+
+418
+00:24:44,398 --> 00:24:50,869
+在所有方面中 这种方法在过去大约十年里效果非常好
+Of all the things, that's something that's worked really well over, say, the past 10 years. Like, we can introduce a new concept, 
+
+419
+00:24:50,869 --> 00:24:53,500
+我们可以引入一个新概念 为 Mod 制作者提供面向玩家的接口
+introduce the player-facing side of it for modders,
+
+420
+00:24:53,500 --> 00:24:58,431
+提供相应的说明文档 确保在游戏运行时能够正确地存盘和读盘
+introduce the exposition side of it, saving and loading to the disk when your game is active. 
+
+421
+00:24:58,431 --> 00:25:00,436
+所以要确保我们把所有这些方面都覆盖到
+So, making sure we hit all of these things.
+
+422
+00:25:00,436 --> 00:25:02,255
+但这并不能解决的问题是
+But the thing it doesn't get you, is
+
+423
+00:25:02,255 --> 00:25:05,613
+这个新概念如何与游戏中所有其他现有元素相互作用
+how does it interplay with all of the other elements of the game?
+
+424
+00:25:05,613 --> 00:25:09,129
+这部分工作是你必须亲自去做的 没人能替你完成这个 对吧？
+Which is something you just have to do. I mean... No one can do that for you, right?
+
+425
+00:25:09,129 --> 00:25:11,755
+你只能自己去思考 坐下来仔细思考
+You just have to think about it. Sit down and think about it.
+
+426
+00:25:11,755 --> 00:25:13,597
+而且你不可能考虑到所有的可能性
+And you're not gonna be able to do them all. Now, we have...
+
+427
+00:25:13,597 --> 00:25:17,816
+现在 假设我们游戏里已经有了 200 个概念 我们准备加入第 201 个
+Let's say we had 200 concepts in the game and we're gonna go up to 201 concepts,
+
+428
+00:25:17,816 --> 00:25:23,179
+你必须接受一个事实 那就是你不可能建立起 200 种新的潜在联系
+you have to just accept that you're not gonna have 200 possible connections.
+
+429
+00:25:23,179 --> 00:25:25,845
+你可能只会实现比如你最初想到的那五种联系
+You're gonna have, like, the five that you thought of.
+
+430
+00:25:28,884 --> 00:25:34,188
+多年以来 矮人要塞在游戏行业内外都赢得了独特的声誉
+- [Danny] Over the years, Dwarf Fortress carved out a reputation both inside the games industry, and out. 
+
+431
+00:25:34,188 --> 00:25:36,731
+当各种离奇的故事从矮人要塞论坛传播开来时
+While stories bled out from the Dwarf Fortress forums,
+
+432
+00:25:36,731 --> 00:25:40,418
+各大游戏媒体也常常评论它在行业中独一无二的地位
+gaming websites would often comment on its unique place within the industry.
+
+433
+00:25:40,418 --> 00:25:43,984
+与此同时 纽约现代艺术博物馆和《纽约时报》
+While both the New York Museum of Modern Art and the New York Times
+
+434
+00:25:43,984 --> 00:25:48,216
+都曾对这款游戏特立独行的起源故事和与众不同的愿景表示赞赏
+celebrated the game’s idiosyncratic origin story, and distinctive vision.
+
+435
+00:25:48,216 --> 00:25:52,282
+但无论外界如何关注 这么多年来 塔恩的生活一直极为简朴
+But regardless of this attention, throughout all these years, Tarn was living incredibly frugally.
+
+436
+00:25:52,282 --> 00:25:56,491
+他整日埋头编程 几乎从不旅行 社交生活也相当有限
+Programming all day, never travelling or having much of a social life.
+
+437
+00:25:56,491 --> 00:26:00,138
+而且在很长一段时间里 兄弟俩都是将这款游戏免费提供给玩家的
+And for much of this time the boys were giving away the game for free.
+
+438
+00:26:00,138 --> 00:26:03,211
+直到某个命中注定的日子
+That was, until one fateful day, when a fan showed Tarn
+
+439
+00:26:03,211 --> 00:26:07,014
+一位粉丝向塔恩展示了如何在他们的Bay12网站上添加一个PayPal捐款按钮
+how to stick a PayPal donation button on the Bay  12 website
+
+440
+00:26:07,014 --> 00:26:09,810
+目的仅仅是为了能在塔恩生日时给他汇点钱
+just so he could send him some money for his birthday.
+
+441
+00:26:09,810 --> 00:26:14,285
+在随后的几周乃至数月里 越来越多的玩家通过这个按钮进行了捐赠
+Over the next weeks and months, more and more players donated via this button.
+
+442
+00:26:14,285 --> 00:26:17,817
+这笔钱从未足够让兄弟两人都全职投入矮人要塞的开发
+It was never enough for both boys to work on Dwarf Fortress full-time,
+
+443
+00:26:17,817 --> 00:26:19,533
+但这无疑是巨大的帮助
+but it was a massive help.
+
+444
+00:26:19,533 --> 00:26:23,510
+后来当会员制平台Patreon上线后 兄弟俩也建立了自己的主页
+But when the membership platform Patreon launched, the boys set-up their own page,
+
+445
+00:26:23,510 --> 00:26:26,777
+这让他们得以从赞助者那里获得一笔虽小但稳定的收入
+allowing them a small but steady income from their patrons.
+
+446
+00:26:26,777 --> 00:26:30,041
+到了这个阶段 这笔收入足以让扎克辞去他在便利店的工作
+At this stage it was enough for Zach to leave his convenience store job
+
+447
+00:26:30,041 --> 00:26:32,584
+全职加入塔恩共同开发这个项目
+and join Tarn on the project full-time.
+
+448
+00:26:32,584 --> 00:26:37,384
+但塔恩依然不常出门 他把自己锁在公寓里 全身心投入矮人要塞
+But Tarn wasn't getting out much. He locked himself in his apartment and focused on Dwarf Fortress.
+
+449
+00:26:37,384 --> 00:26:40,710
+他告诉我 他曾用一块木板封住了房间里唯一的窗户
+He told me how he fixed a wooden plank across the one window in his room
+
+450
+00:26:40,710 --> 00:26:42,717
+以阻挡阳光射入
+to stop the sunlight from getting in.
+
+451
+00:26:42,717 --> 00:26:48,842
+他白天睡觉 选择在晚上11点到早上7点之间工作以减少干扰
+He slept during the day, choosing to work from 11:00 at night until 7:00 in the morning to limit distractions. 
+
+452
+00:26:48,842 --> 00:26:51,989
+虽然扎克多年来也从事过许多艰苦的工作
+And while Zach had worked many difficult jobs over the years
+
+453
+00:26:51,989 --> 00:26:55,578
+但至少他有人可以分担那些艰难的时刻……
+at least he had somebody else to share the tough moments with…
+
+454
+00:26:55,578 --> 00:26:58,948
+我想 现在是时候向大家介绍这个团队的第三位成员了
+I think it's about time we introduced you to the third member of this crew.
+
+455
+00:26:58,948 --> 00:27:01,393
+她不参与编程 也不负责美术
+She doesn’t program or make art.
+
+456
+00:27:01,393 --> 00:27:05,960
+但她对这个故事的贡献……意义非凡
+But her contribution to this story is ... quite significant.
+
+457
+00:27:07,968 --> 00:27:11,529
+我是安妮·福斯曼-亚当斯 扎克·亚当斯的妻子
+- Er, so I'm Annie Forsman-Adams. I'm married to Zach Adams.
+
+458
+00:27:11,529 --> 00:27:13,346
+所以我是塔恩的弟媳
+So I'm Tarn's sister-in-law.
+
+459
+00:27:13,346 --> 00:27:15,317
+是的 我们在网上认识的
+Yeah, we met online.
+
+460
+00:27:15,317 --> 00:27:18,125
+他就是非常真诚
+He, just, was so genuine and he was so...
+
+461
+00:27:18,125 --> 00:27:21,593
+而且他……他从不害怕让自己看起来有点傻或者诸如此类的
+He wasn't afraid of looking silly or just... anything like that.
+
+462
+00:27:21,593 --> 00:27:23,644
+他只想做真实的自己
+He just wanted to be himself.
+
+463
+00:27:23,644 --> 00:27:26,388
+他也挺古怪的 这一点我特别喜欢
+He's also pretty weird, which I really liked (chuckles)
+
+464
+00:27:26,388 --> 00:27:30,372
+而且我记得我们第一次约会时他给我讲了一个故事
+and, I think on our first date, he told me a story about, erm,
+
+465
+00:27:30,372 --> 00:27:32,814
+是关于给塔恩的猫过生日的事
+celebrating Tarn's cat's birthday.
+
+466
+00:27:32,814 --> 00:27:35,893
+我的家人对我来说非常重要 他也表达了同样的想法
+My family's really important to me, and he said the same thing.
+
+467
+00:27:35,893 --> 00:27:40,055
+他当时说 “如果我们不能和对方的家人和睦相处 那我们俩就没可能走下去”
+He's like, "If we don't get along with each other's families, there just isn't a future here."
+
+468
+00:27:40,055 --> 00:27:44,030
+后来我见到了塔恩 感觉也是一样 就好像这两个人 嗯……
+I met Tarn and it was the same thing. It was just like, here are these two, like...
+
+469
+00:27:44,030 --> 00:27:47,515
+我记得我们一起去了动物园 那次算是我们的第一次“家庭约会”
+I think we went to the zoo. That was, like, our first "family date".
+
+470
+00:27:47,515 --> 00:27:51,144
+我觉得他们俩最可爱的一点就是特别能犯傻
+Erm, I think my favourite thing about them is they are so silly.
+
+471
+00:27:51,144 --> 00:27:54,196
+就是 他们真的特别能犯傻
+Like, they are just so silly.
+
+472
+00:27:54,196 --> 00:27:58,521
+他们很容易就能在日常生活中发现各种笑点
+It's really easy for them to just find the funniness in everyday life.
+
+473
+00:27:58,521 --> 00:28:02,664
+这让生活充满了乐趣 和他们在一起很开心
+And that makes life fun to live. Like, it just makes them fun to be around.
+
+474
+00:28:02,664 --> 00:28:06,250
+这能让难熬的日子变得好过一些
+It makes hard days better. It makes, erm,
+
+475
+00:28:06,250 --> 00:28:10,183
+也能让面对世间的种种不幸时 更容易 怎么说呢 去承受
+the tragedies of the world easier to, kind of, stomach.
+
+476
+00:28:12,193 --> 00:28:16,079
+我是在这儿长大的 在一个叫Suquamish的原住民保留地
+- [Annie] Erm, so I grew up here. I grew up in an Indigenous reservation
+
+477
+00:28:16,079 --> 00:28:20,878
+离我们现在住的地方不远 我们现在就住在那里
+called Suquamish, which is not far from here, where we currently are.
+
+478
+00:28:20,878 --> 00:28:26,133
+我小时候的日子过得挺艰难的
+We actually live there now. My life was pretty difficult, growing up as a kid.
+
+479
+00:28:26,133 --> 00:28:29,329
+我的父母都有心理健康和成瘾方面的问题
+Erm, my parents struggled with mental health and addiction.
+
+480
+00:28:29,329 --> 00:28:33,108
+我们家经历了很多创伤
+And we had, erm, we had a lot of trauma that happened.
+
+481
+00:28:33,108 --> 00:28:38,170
+而且你知道 作为世世代代生活在我们这个原住民社区的原住民
+And we also, y'know, we were constantly dealing with the generational trauma
+
+482
+00:28:38,170 --> 00:28:42,131
+而且你知道 作为世世代代生活在我们这个原住民社区的原住民
+of being Indigenous people living on an Indigenous...
+
+483
+00:28:42,131 --> 00:28:45,272
+我们也一直在承受着代际创伤带来的影响
+in the Indigenous community that we had lived in forever.
+
+484
+00:28:45,272 --> 00:28:49,880
+我的家族 我们可以把祖先追溯到ChiefSi'ahl（西雅图酋长）
+So my family, we can trace our ancestry back to Chief Si'ahl.
+
+485
+00:28:49,880 --> 00:28:52,539
+我们从未间断地生活在这片保留地上
+We've lived on the reservation unbroken.
+
+486
+00:28:52,539 --> 00:28:57,019
+我在这里长大 如果我们将来有孩子 我们也会在这里把他们抚养成人
+I was raised there. If we ever had children, we would raise them there.
+
+487
+00:28:57,019 --> 00:29:01,897
+我接受了好多年的心理治疗 而且你知道 治疗师会谈到所谓的“家庭角色”
+I've gone through dozens of years of therapy. And, y'know, they talk about the "family roles"
+
+488
+00:29:01,897 --> 00:29:03,919
+我的角色基本上就是那个照顾者
+and, like, my role was very much the caretaker.
+
+489
+00:29:03,919 --> 00:29:06,720
+我一直照顾着我长期患病的母亲
+And so I was taking care of my mom, who was chronically ill,
+
+490
+00:29:06,720 --> 00:29:11,003
+也照顾着我的父亲 就是差不多……这就是我的角色
+and taking care of my dad, and just, kind of... That was my role.
+
+491
+00:29:11,003 --> 00:29:14,644
+然后有一次……有一天 这一切好像突然就停止了
+Erm, and then one time... one day that all just kinda stopped.
+
+492
+00:29:14,644 --> 00:29:19,105
+我父亲戒了酒 我那个同样有成瘾问题的哥哥也戒了酒
+My dad had been sober, my brother who also struggled with addiction got sober,
+
+493
+00:29:19,105 --> 00:29:21,230
+而我的母亲去世了
+and my mom had passed away.
+
+494
+00:29:21,230 --> 00:29:26,196
+突然之间 我有点茫然 “那我接下来该干什么呢？”
+And all of a sudden, I was kind of like, "Well, what do I do now?
+
+495
+00:29:26,196 --> 00:29:28,213
+“我没有角色可扮演了”
+"I don't have a role."
+
+496
+00:29:28,213 --> 00:29:35,047
+我和扎克相遇时 我刚刚开始我的职业生涯 当时我从事维权工作
+Zach and I met just as I had started my career, and I was working as an advocate.
+
+497
+00:29:35,047 --> 00:29:38,963
+后来他真的帮了我很多 他非常支持我
+And then he really helped me. He was really a big support in being like...
+
+498
+00:29:38,963 --> 00:29:42,990
+他会说……“好 你想回学校念书 你想做 那我们就去实现它”
+"Okay, you wanna go back to school, that's what you wanna do, let's do it.
+
+499
+00:29:42,990 --> 00:29:44,948
+“我们会想办法解决困难的”
+"We'll figure out a way to make it work."
+
+500
+00:29:44,948 --> 00:29:49,116
+在矮人要塞开发的大部分时间里 安妮已经是这个小家庭的一份子
+- [Danny] Annie had been part of the boys' family for most of the development of Dwarf Fortress. 
+
+501
+00:29:49,116 --> 00:29:51,636
+她后来获得了犯罪学学士学位
+She later graduated with a BA in Criminology,
+
+502
+00:29:51,636 --> 00:29:55,486
+并在当地的司法系统里取得了卓越的职业成就
+and has had a great career in the local justice system since – rising to
+
+503
+00:29:55,486 --> 00:30:00,687
+一路晋升为华盛顿州美洲原住民反家暴联盟的项目总监
+Project Director for the Washington State Native American Coalition Against Domestic Violence.
+
+504
+00:30:00,687 --> 00:30:04,700
+在我们进行这次访谈时 她正在努力完成她的硕士学位
+She was attempting to wrap-up her Master's Degree when we conducted this interview.
+
+505
+00:30:04,700 --> 00:30:09,416
+这也意味着 作为她的丈夫 扎克享受着她雇主提供的医疗保险
+This also meant that, as her husband, Zach was covered by her employer's medical insurance 
+
+506
+00:30:09,416 --> 00:30:11,702
+而另一方面 塔恩则没有这份保障
+– while Tarn, on the other hand, was not.
+
+507
+00:30:11,702 --> 00:30:15,652
+安妮心地善良 并且和亚当斯兄弟一样拥有令人敬佩的才智
+Annie is a good soul and, like the boys, disarmingly intelligent.
+
+508
+00:30:15,652 --> 00:30:19,675
+在扎克身上 她找到了坚实的依靠 一个能让她欢笑、安心的人
+In Zach, she found a rock. Somebody who made her laugh and smile, and feel safe.
+
+509
+00:30:19,675 --> 00:30:22,373
+他们共同建立了自己的小家 养了很多小动物
+They made a home for themselves, and filled it with animals.
+
+510
+00:30:22,373 --> 00:30:27,448
+生活并非总是甜美如意 扎克和塔恩一样 多年来也饱受自身心理健康问题的困扰
+Life wasn't always peachy. Zach, like Tarn, has struggled with his own mental-health issues over the years.
+
+511
+00:30:27,448 --> 00:30:31,724
+但在安妮身上 他找到了一个能在危难时刻为他挺身而出、维护他权益的人
+But, in Annie, he found somebody to advocate for him in those moments of need.
+
+512
+00:30:31,724 --> 00:30:35,393
+然而当扎克因为身体上一个令人担忧的状况去看医生时
+But all of this was suddenly under threat, when Zach went to the doctor
+
+513
+00:30:35,393 --> 00:30:38,243
+他们所拥有的一切都突然面临着威胁
+about something that was worrying him.
+
+514
+00:30:38,829 --> 00:30:42,125
+说实话 那段经历至今想起来还有点恍惚 像一场高烧中的梦
+- To be honest, it's still a little bit of a fever dream. It was like...
+
+515
+00:30:42,125 --> 00:30:45,423
+当时是……你知道他去检查 他的鼻子侧面长了个东西
+Y'know, he went in. Er, he had this thing on the side of his nose
+
+516
+00:30:45,423 --> 00:30:47,132
+他去看了医生
+and he went to the doctor.
+
+517
+00:30:47,132 --> 00:30:49,386
+医生说 “不行 我们得仔细检查一下”
+And the doctor said, "No, we need to have that checked out."
+
+518
+00:30:49,386 --> 00:30:52,388
+然后皮肤科医生告诉他：“是癌症”
+And the dermatologist said, "It's cancer."
+
+519
+00:30:52,388 --> 00:30:55,831
+那一刻我们瞬间懵了 “天啊 我们该怎么办？”
+Then it was suddenly like, "Well, what the hell do we do?"
+
+520
+00:30:55,831 --> 00:30:58,691
+癌症 这个词太吓人了
+Like, cancer, that's a really scary word.
+
+521
+00:30:58,691 --> 00:31:02,366
+我们那时还和他的父母住在一起 所以我们得到了很多支持
+We were living with his parents at the time, so we had a ton of support.
+
+522
+00:31:02,366 --> 00:31:03,858
+所有我们需要的支持都有
+We had all the support we needed.
+
+523
+00:31:03,858 --> 00:31:07,577
+他用的是我的医疗保险 我的保险还不错
+Er, he was on my health insurance. I had great health insurance.
+
+524
+00:31:07,577 --> 00:31:11,800
+但是你知道 最后我们还是收到了一张几千美元的账单
+But, y'know, it still ended up... We got a bill for thousands of dollars.
+
+525
+00:31:11,800 --> 00:31:15,356
+而且他属于那种非常容易得皮肤癌的体质
+And then, like, he's very prone to skin cancer
+
+526
+00:31:15,356 --> 00:31:21,498
+所以癌症随时可能复发的念头真的、真的很让人恐惧
+and so the idea that it could come back at any time is really, really scary.
+
+527
+00:31:21,498 --> 00:31:23,612
+然后我们开始想到塔恩
+And then we started thinking about Tarn.
+
+528
+00:31:23,612 --> 00:31:26,328
+塔恩几乎有着所有相同的风险因素
+And Tarn has kinda all these same risk factors.
+
+529
+00:31:26,328 --> 00:31:30,589
+所有那些相似的早期生活习惯
+All these same early-lifestyle things.
+
+530
+00:31:30,589 --> 00:31:35,439
+如果同样的事情发生在他身上 他会彻底垮掉的
+And if that happened to him, he would be wiped out.
+
+531
+00:31:35,439 --> 00:31:39,399
+真的 那会让他倾家荡产 所以我们开始认真思考
+Like, that would just wipe him out. So we really started to think...
+
+532
+00:31:39,399 --> 00:31:46,164
+第一  关于照顾好自己、定期体检
+1) About, just the importance of, like, taking care of ourselves, and getting regular checks and being able to go 
+
+533
+00:31:46,164 --> 00:31:50,576
+能够按时去看医生、并且持续关注健康状况的重要性
+to the doctor regularly, and being able to keep up on all of that.
+
+534
+00:31:50,576 --> 00:31:55,141
+第二 我们未来的长期规划是什么？
+And then 2) Like, what is our long-term plan here? Because, obviously this
+
+535
+00:31:55,141 --> 00:31:57,656
+因为很明显 这种健康问题未来可能还会出现
+is going to be something that continues to happen
+
+536
+00:31:57,656 --> 00:32:00,164
+我们必须要有足够的钱来应对
+and we're gonna have to have the money to pay for it.
+
+537
+00:32:00,164 --> 00:32:05,371
+你知道 我们当时不知道该怎么办 但我们拥有这个东西
+Y'know, we didn't know what we were gonna do. But we have this thing,
+
+538
+00:32:05,371 --> 00:32:10,871
+我们拥有矮人要塞 它像是我们所有人生活中的一个恒定支点
+we have Dwarf Fortress, which was, like, this constant in all of our lives.
+
+539
+00:32:10,871 --> 00:32:16,683
+所以最终 正是它在某种程度上拯救了我们所有人
+And so it ended up being the thing that kinda saved us all.
+
+540
+00:32:17,532 --> 00:32:23,439
+在将两辈子的光阴、精力与热情倾注于矮人要塞这个项目之后
+- After investing two lifetimes of time, energy, and passion into the Dwarf Fortress project 
+
+541
+00:32:23,439 --> 00:32:26,635
+终于到了这款游戏反哺他们的时候了
+it was finally time for the game to give something back.
+
+542
+00:32:26,635 --> 00:32:30,995
+但是要将一款Bug众多、没有图形界面
+But monetizing a buggy sim with no graphics, 
+
+543
+00:32:30,995 --> 00:32:36,528
+且拥有一群习惯了免费游玩的硬核粉丝的模拟游戏成功商业化绝非易事
+and a hardcore fanbase who were used to playing it for free, was gonna be no easy task. 
+
+544
+00:32:36,528 --> 00:32:41,052
+在本系列的下一集中 我们将探讨0.5版本的开发历程
+On the next episode in this series we cover the development of Version 0.5
+
+545
+00:32:41,052 --> 00:32:44,122
+这个即将在Steam平台发售的矮人要塞版本
+– the version of Dwarf Fortress that would be sold on Steam.
+
+546
+00:32:44,122 --> 00:32:48,146
+它将配备图形界面、音效等现代化便利功能
+Fitted with modern conveniences like graphics, sound effects
+
+547
+00:32:48,146 --> 00:32:51,388
+以及一个无需硕士学位也能轻松上手的用户界面
+and a UI you don't need a Master's Degree to navigate.
+
+548
+00:32:51,388 --> 00:32:53,048
+非常感谢观看本集
+Thanks so much for watching this episode.
+
+549
+00:32:53,048 --> 00:32:57,478
+如果您想观看本系列的第三集 可以在下周通过YouTube观看
+If you'd like to watch the third in this series, you can do so next week here on YouTube
+
+550
+00:32:57,478 --> 00:33:00,956
+或者现在就前往Patreon.com/noclip支持我们
+or right now, over at Patreon.com/noclip
+
+551
+00:33:00,956 --> 00:33:06,807
+您的支持也将帮助我们这个小型的独立团队创作更多类似的故事
+and you'll also be helping support our small, independant team create more stories like these. 
+
